@@ -1,0 +1,43 @@
+{
+  "name": "bandtotp-astrobox-importer-js",
+  "private": true,
+  "version": "1.0.0",
+  "description": "AstroBox desktop plugin for importing otpauth URI text files into BandTOTP.",
+  "license": "MIT",
+  "author": "Dustbin-lst",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Dustbin-lst/BandTOTP-AstroBox-Importer.git"
+  },
+  "homepage": "https://github.com/Dustbin-lst/BandTOTP-AstroBox-Importer#readme",
+  "bugs": {
+    "url": "https://github.com/Dustbin-lst/BandTOTP-AstroBox-Importer/issues"
+  },
+  "keywords": [
+    "astrobox",
+    "bandtotp",
+    "totp",
+    "otpauth",
+    "xiaomi-smart-band"
+  ],
+  "engines": {
+    "node": ">=24",
+    "npm": ">=11"
+  },
+  "scripts": {
+    "build": "rspack build",
+    "package": "npm run build && python scripts/package_abp.py",
+    "test": "tsx --test src/parser.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "astrobox-plugin-sdk": "1.1.3"
+  },
+  "devDependencies": {
+    "@rspack/cli": "1.4.6",
+    "@rspack/core": "1.4.6",
+    "ts-node": "^10.9.2",
+    "tsx": "^4.20.6",
+    "typescript": "5.8.3"
+  }
+}

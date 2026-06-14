@@ -1,0 +1,19 @@
+{
+  "name": "BandTOTP-Importer-JS",
+  "icon": "icon.png",
+  "version": "1.0.0",
+  "description": "Import otpauth URI text files into BandTOTP through AstroBox.",
+  "author": "BandTOTP",
+  "website": "https://github.com/Dustbin-lst/BandTOTP-AstroBox-Importer",
+  "entry": "main.js",
+  "api_level": 1,
+  "permissions": [
+    "event",
+    "interconnect",
+    "lifecycle",
+    "filesystem",
+    "native",
+    "ui",
+    "thirdpartyapp"
+  ]
+}

@@ -1,0 +1,11 @@
+node_modules/
+dist/
+target/
+logs/
+*.log
+.env
+.env.*
+!.env.example
+*.tsbuildinfo
+.DS_Store
+Thumbs.db
