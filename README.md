@@ -90,7 +90,7 @@ https://github.com/DaiYiZhi/BandTOTP-AstroBox-Importer/releases
 
 1. 先通过 AstroBox 把 BandTOTP RPK 安装到手环。
 2. 在 AstroBox 中安装 `BandTOTP-Importer-JS.abp`。
-3. 连接小米手环 10 系列设备。
+3. 连接小米手环系列设备。
 4. 在手环上打开 BandTOTP，并保持前台打开。
 5. 打开本导入插件，选择 UTF-8 编码的 `.txt` 文件，然后导入。
 
