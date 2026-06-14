@@ -141,13 +141,3 @@ npm run package
 
 本地产物会生成到 `dist/BandTOTP-Importer-JS.abp`。`dist/` 不提交到 Git；正式发布时通过 GitHub Release 附件分发 `.abp`。
 
-### 常见问题
-
-**为什么 `package.json` 里是 `private: true`？**  
-这个项目发布的是 AstroBox `.abp` 插件，不是 npm 包。保留 `private: true` 可以避免误发布到 npm。
-
-**为什么不提交 `dist/`？**  
-构建产物变化频繁，更适合作为 Release 附件分发。
-
-**如果以前安装过测试版导入器怎么办？**  
-先卸载旧包，再安装 `BandTOTP-Importer-JS`。
