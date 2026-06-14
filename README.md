@@ -10,7 +10,7 @@ This repository contains the TypeScript source for the JS AstroBox plugin. The i
 
 Download `BandTOTP-Importer-JS.abp` from the latest GitHub Release:
 
-https://github.com/Dustbin-lst/BandTOTP-AstroBox-Importer/releases
+https://github.com/DaiYiZhi/BandTOTP-AstroBox-Importer/releases
 
 ### Use
 
@@ -84,7 +84,7 @@ Uninstall the older package first, then install `BandTOTP-Importer-JS`.
 
 从最新 GitHub Release 下载 `BandTOTP-Importer-JS.abp`：
 
-https://github.com/Dustbin-lst/BandTOTP-AstroBox-Importer/releases
+https://github.com/DaiYiZhi/BandTOTP-AstroBox-Importer/releases
 
 ### 使用
 

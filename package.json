@@ -4,14 +4,14 @@
   "version": "1.0.0",
   "description": "AstroBox desktop plugin for importing otpauth URI text files into BandTOTP.",
   "license": "MIT",
-  "author": "Dustbin-lst",
+  "author": "DaiYiZhi",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Dustbin-lst/BandTOTP-AstroBox-Importer.git"
+    "url": "git+https://github.com/DaiYiZhi/BandTOTP-AstroBox-Importer.git"
   },
-  "homepage": "https://github.com/Dustbin-lst/BandTOTP-AstroBox-Importer#readme",
+  "homepage": "https://github.com/DaiYiZhi/BandTOTP-AstroBox-Importer#readme",
   "bugs": {
-    "url": "https://github.com/Dustbin-lst/BandTOTP-AstroBox-Importer/issues"
+    "url": "https://github.com/DaiYiZhi/BandTOTP-AstroBox-Importer/issues"
   },
   "keywords": [
     "astrobox",

@@ -3,8 +3,8 @@
   "icon": "icon.png",
   "version": "1.0.0",
   "description": "Import otpauth URI text files into BandTOTP through AstroBox.",
-  "author": "BandTOTP",
-  "website": "https://github.com/Dustbin-lst/BandTOTP-AstroBox-Importer",
+  "author": "DaiYiZhi",
+  "website": "https://github.com/DaiYiZhi/BandTOTP-AstroBox-Importer",
   "entry": "main.js",
   "api_level": 1,
   "permissions": [
